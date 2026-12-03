@@ -1,12 +1,12 @@
 ---
 title: Toolbox (FatTools)
 sidebar_label: Toolbox (FatTools)
-description: "FatTools (fat-tools) plugin reference: the three-part UI of 100 local tools, how to find and use them, shared conventions across tool pages (search, routing, two execution modes, copy/export, usage history), dashboard blocks and troubleshooting."
+description: "FatTools (fat-tools) v0.1.2 reference: the three-part UI of 126 local tools, how to find and use them, shared conventions across tool pages (search shortcuts, routing, two execution modes, copy/export, usage history), the two recent batches of new tools, dashboard blocks and troubleshooting."
 ---
 
 # Toolbox (FatTools)
 
-> Once FatTools is installed, a **wrench icon** appears in the activity bar. Click it and you get a two-pane workbench: a tool menu on the left, one tool page on the right, with "100 tools" at the top of the sidebar. Text diff, JSON formatting, hashing, QR codes, invoice archiving... the tools do very different things, but they are **all used the same way**: find it → open it → type something → copy or export the result → a restorable usage record is written automatically. This article focuses on **how to use the toolbox** and the **mechanisms shared by every tool**; only a handful of tools are described individually.
+> Once FatTools is installed, a **wrench icon** appears in the activity bar. Click it and you get a two-pane workbench: a tool menu on the left, one tool page on the right, with "126 tools" at the top of the sidebar (v0.1.2). Text diff, JSON formatting, hashing, QR codes, invoice archiving... the tools do very different things, but they are **all used the same way**: find it → open it → type something → copy or export the result → a restorable usage record is written automatically. This article focuses on **how to use the toolbox** and the **mechanisms shared by every tool**; only a handful of tools are described individually.
 
 ## 1. What It Is: A UI-Oriented Plugin
 
@@ -14,10 +14,10 @@ FatTools (`fat-tools`, manifest name `Fat Tools`) in the [plugin overview](./ind
 
 | Aspect | Detail |
 | --- | --- |
-| Tool count | **100 tools** in the current version, organised into 11 categories; trust the "N tools" counter in the sidebar |
+| Tool count | **126 tools (v0.1.2)** in the current version, organised into 11 categories; trust the "N tools" counter in the sidebar |
 | UI contributions | Activity bar wrench, primary sidebar menu, workbench page, `/tools/<toolId>` route pages, settings page, global-search items |
 | Where computation happens | Almost all tools are **pure frontend**: text, encodings, images and PDFs are processed locally in the browser, never uploaded |
-| Plugin backend | Only usage history (`history.db`) and a few format conversions; no business HTTP port, no part in ordinary tool computation |
+| Plugin backend | Only usage history (`history.db`) and a few format conversions; host API calls carry `X-Fat-Api-Token`; no business HTTP port, no part in ordinary tool computation |
 | Extra contributions | 2 dashboard block types, 2 commands, a display config panel; `panel` / `footer` are `false` in plugin.json |
 
 ![Where FatTools fits in FatNotes](pathname:///fat-notes-home/img/instruction/fatTools/en/ft-arch.png)
@@ -40,7 +40,7 @@ Install and enable `fat-tools` in the [Extensions center](../guides/extensions.m
 
 ### 2.2 Four Ways to Find a Tool
 
-You never need to scroll through 100 cards. The search box at the top of the menu matches **title, description, category and tool id**, and understands Chinese, English, full pinyin and pinyin initials:
+You never need to scroll through 126 cards. The search box at the top of the menu matches **title, description, category and tool id**, and understands Chinese, English, full pinyin and pinyin initials:
 
 | Method | How | Best for |
 | --- | --- | --- |
@@ -57,7 +57,11 @@ You never need to scroll through 100 cards. The search box at the top of the men
 
 *Four initials narrow the list to a single result; full pinyin (e.g. `zishutongji`) works too.*
 
-The cleverest route is **content shortcut**: the plugin registers an input pattern for a group of tools. Type the expression `1+2*3` into global search and it lists Calculator and Scientific Calculator directly; selecting a result not only opens the tool but also pastes that text into its input.
+The cleverest route is **content shortcut**: the plugin registers an input pattern for a group of tools. Type the expression `1+2*3` into global search and it lists Calculator and Scientific Calculator directly; selecting a result not only opens the tool but also pastes that text into its input. There are 19 kinds of input patterns today: expressions / scientific expressions, timestamps, time maths, color values, URL parsing, URL encode/decode, Base64, JWT, Morse code, JSON, regex, radix, ID numbers, Punycode, ULID, MAC, cURL and IPv6.
+
+:::tip When is the input actually filled?
+Only when the typed content **matches the tool's input pattern**. If you simply matched a tool name or keyword (for example searching "Calculator"), selecting the result only opens the tool — the search term is not pasted in. This behaviour was tightened in v0.1.1.
+:::
 
 ![Typing an expression in global search jumps to Calculator](pathname:///fat-notes-home/img/instruction/fatTools/en/ft-global-search.png)
 
@@ -75,7 +79,7 @@ That is the placeholder shown while the route is not under `/tools/*`. Click the
 
 ![One complete tool run and the shared-feature cheat sheet](pathname:///fat-notes-home/img/instruction/fatTools/en/ft-common.png)
 
-*The six steps "find → open → compute → take → record → reuse" are largely identical across all 100 tools; every row in the table gives an example you can reproduce.* · <a href="/fat-notes-home/img/instruction/fatTools/en/ft-common.png" target="_blank" rel="noopener">Open full size</a>
+*The six steps "find → open → compute → take → record → reuse" are largely identical across all 126 tools; every row in the table gives an example you can reproduce.* · <a href="/fat-notes-home/img/instruction/fatTools/en/ft-common.png" target="_blank" rel="noopener">Open full size</a>
 
 ### 3.1 The Four Sections of a Tool Page
 
@@ -144,27 +148,36 @@ History includes pasted text, expressions, JSON and similar content. After worki
 
 ## 5. A Quick Look at the Tools
 
-The 100 tools are grouped into 11 categories. The table below is a map, not a complete inventory:
+The 126 tools are grouped into 11 categories. The table below is a map, not a complete inventory:
 
 | Category | Count | Representative tools |
 | --- | --- | --- |
-| Text | 16 | Text Diff, Regex Tester, Markdown Preview, Data Masking |
-| Encoding | 12 | Base64, URL Encode/Decode, Color Converter, Contrast Checker |
-| Dev | 24 | JSON Tool, Hash, Timestamp Converter, cURL Parser |
-| Numbers | 13 | Calculator, Radix Converter, Unit Converter, Loan Calculator |
+| Text | 18 | Text Diff, Regex Tester, Markdown Preview, Data Masking, URL Slug, Text Similarity |
+| Encoding | 13 | Base64, URL Encode/Decode, Color Converter, Contrast Checker, Palette |
+| Dev | 33 | JSON Tool, Hash, Timestamp Converter, cURL Parser, SQL Formatter, JWT Signer, CSS / HTML Formatter |
+| Numbers | 17 | Calculator, Radix Converter, Unit Converter, Loan Calculator, Fraction, Combinatorics, Split Bill |
 | Drawing | 2 | Canvas, Meme Maker |
-| Generators | 8 | Password Generator, QR Code, Lucky Wheel, Dice |
-| Time | 5 | Stopwatch / Countdown, Holiday Calendar, Lunar Converter |
-| Life | 10 | Kinship Graph, Website Navigator, After-tax Salary, Luhn Check |
-| Files | 7 | PDF Merge / Split, Invoice Tool, Grid Split, Screenshot |
+| Generators | 11 | Password Generator, QR Code, Lucky Wheel, Dice, Fake Data, NanoID |
+| Time | 8 | Stopwatch / Countdown, Holiday Calendar, Lunar Converter, World Timezone, Relative Time, Age Calculator |
+| Life | 13 | Kinship Graph, Website Navigator, After-tax Salary, Luhn Check, Due Date, BMR, ISBN Check |
+| Files | 8 | PDF Merge / Split, Invoice Tool, Grid Split, Screenshot, Image Compress |
 | History | 1 | Chinese Dynasties |
 | Records | 2 | Todo List, Operation History |
+
+Each of the last two releases added 13 tools (100 → 113 → 126):
+
+| Batch | Tools added |
+| --- | --- |
+| v0.1.1 (second batch, 13) | SQL Formatter, JWT Signer, HTTP Message, Bitwise (Dev); Palette (Encoding); Image Compress (Files); Fake Data, Lorem, Random Group (Generators); World Timezone (Time); Due Date (Life); Fraction, Combinatorics (Numbers) |
+| v0.1.2 (third batch, 13) | URL Slug, Text Similarity (Text); CSS Formatter, HTML Formatter, NanoID, Query Builder, JSON Key Sort (Dev); Relative Time, Age Calculator (Time); Split Bill, Number to Chinese (Numbers); BMR, ISBN Check (Life) |
+
+> The "Daily Question / Algorithm Demo / React / Vue / JavaScript / Python" cards in the add-component panel's **IT 面试** group are **not** FatTools tools — they are dashboard cards contributed by [IT Interview Bank](./fat-it-interview.md). The two plugins just happen to live in the same ecosystem.
 
 A few tools that best show "when would I need this":
 
 | Tool | What it does | Typical use |
 | --- | --- | --- |
-| Text Diff | Line-level diff of two texts, side by side with additions / deletions | Comparing config files or API responses |
+| Text Diff | Line-level diff of two texts, side by side with additions / deletions, plus highlighting of unchanged fields inside changed lines | Comparing config files or API responses |
 | Regex Tester | Live match highlighting, capture groups and named groups | Building a log-parsing rule while verifying it |
 | JSON Tool | Format / minify / validate with error positions | Debugging a long JSON response |
 | Hash | Text and file hashing, 12 algorithms including MD5 / SHA-1/2/3 / SM3 / CRC-32 | Verifying downloads, generating digests |
@@ -216,7 +229,7 @@ Three more low-profile but useful entry points: the `fat-tools.openTool(toolId)`
 A few boundaries worth keeping in mind:
 
 - **It is a UI plugin, not a data-source plugin**: tools are not bound to books, tables or dashboard queries; ordinary tool pages need no data-source configuration.
-- **The backend is not a computation engine**: a Python backend is enabled in the manifest, but it mainly serves usage history and a few conversions. Most tools keep working when the backend is down — records simply fall back to browser storage.
+- **The backend is not a computation engine**: a Python backend is enabled in the manifest, but it mainly serves usage history and a few conversions, and host API calls carry `X-Fat-Api-Token`. Most tools keep working when the backend is down — records simply fall back to browser storage.
 - **Records stay local**: they contain input content, so clear them after sensitive work; backing up the workspace also copies `fatTools/history.db`.
 - **Version differences**: tool counts, categories and some button labels may change between plugin versions; trust the interface of the installed version.
 

@@ -290,11 +290,11 @@ FatNotes 插件基于 **Module Federation** 在运行时加载（类比 VSCode �
 
 ![第三方插件：Model X 3D 车模](pathname:///fat-notes-home/img/features/plugin-tesla.png)
 
-**工具箱**（fat-tools）：100 个本地小工具，覆盖文本 / 编码 / 开发 / 数值 / 文件等 11 类，三段式工作台支持搜索直达与操作记录：
+**工具箱**（fat-tools）：126 个本地小工具，覆盖文本 / 编码 / 开发 / 数值 / 文件等 11 类，三段式工作台支持搜索直达与操作记录：
 
 ![第三方插件：工具箱](pathname:///fat-notes-home/img/features/plugin-fattools.png)
 
-**IT 面试题库**（fat-it-interview）：364 道题，覆盖前端 / Java / 后端 / 运维 / 算法 / 数据库，支持刷题记录：
+**IT 面试题库**（fat-it-interview）：408 道题，覆盖前端 / Java / 后端 / 运维 / 算法 / 数据库 / 网络 / 操作系统，支持刷题记录、算法逐步演示、七语言代码示例与可执行代码块：
 
 ![第三方插件：IT 面试题库](pathname:///fat-notes-home/img/features/plugin-interview.png)
 

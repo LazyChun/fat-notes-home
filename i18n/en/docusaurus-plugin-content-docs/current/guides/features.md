@@ -256,11 +256,11 @@ The host stays zero-heavy-dependency — chromadb, PaddleOCR, Playwright and oth
 
 ![Third-party plugin: Model X 3D](pathname:///fat-notes-home/img/features/plugin-tesla.png)
 
-**Toolbox** (fat-tools): 100 local mini tools in 11 categories (text, encoding, dev, numbers, files...), in a three-part workbench with search shortcuts and usage history:
+**Toolbox** (fat-tools): 126 local mini tools in 11 categories (text, encoding, dev, numbers, files...), in a three-part workbench with search shortcuts and usage history:
 
 ![Third-party plugin: Toolbox](pathname:///fat-notes-home/img/features/plugin-fattools.png)
 
-**IT Interview Bank** (fat-it-interview): 364 questions across frontend / Java / backend / ops / algorithm / database, with study tracking:
+**IT Interview Bank** (fat-it-interview): 408 questions across frontend / Java / backend / ops / algorithm / database / networking / OS, with study tracking, step-by-step algorithm demos, seven-language code samples and runnable snippets:
 
 ![Third-party plugin: IT interview bank](pathname:///fat-notes-home/img/features/plugin-interview.png)
 
