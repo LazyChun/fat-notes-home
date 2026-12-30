@@ -25,7 +25,7 @@ FatCut (`fat-cut`) in the [popular plugins overview](./index.md) differs from [F
 | Clip properties | Source in-point / duration / volume / opacity / speed / transform (scale · rotate) |
 | AI editing | Prompt → generate a LiteGraph clip arrangement → build the timeline in one click; a node editor fine-tunes each asset / transition / filter |
 | AI config | Recognition model + editing model (from the FatNotes host configuration) |
-| Export | Output path / format (MP4·H.264 / MOV / WebM) / resolution / frame rate, synthesized locally via ffmpeg |
+| Export | Output path / format (MP4·H.264 / MOV / WebM) / resolution / frame rate, synthesized locally via ffmpeg. The host prepares ffmpeg in the background; the first export waits if the download is still running |
 
 ![Editing workbench overview (with region annotation)](pathname:///fat-notes-home/img/instruction/fatCut/zh/fc-workbench.png)
 
@@ -215,7 +215,7 @@ Click the export (export icon) at the top to open the **Export** dialog and synt
 | Frame rate | Follows the project frame rate (e.g. 30fps) |
 | Duration | Total timeline duration (read-only, e.g. 26.9 s) |
 
-Click "Start Export" to synthesize locally via ffmpeg; progress can be viewed inside the dialog.
+Click "Start Export" to synthesize locally via ffmpeg; progress can be viewed inside the dialog. If ffmpeg is still being prepared in the background, export waits for that same install.
 
 ![Export dialog](pathname:///fat-notes-home/img/instruction/fatCut/zh/fc-export.png)
 

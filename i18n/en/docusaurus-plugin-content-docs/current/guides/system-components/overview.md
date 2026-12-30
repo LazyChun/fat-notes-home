@@ -13,9 +13,9 @@ FatNotes provides **52 system components in 10 categories**. Below they are list
 
 ## Component panel
 
-![Component panel (top): Charts, Window, Layout, AI, Data, Filter, Form, Office](pathname:///fat-notes-home/img/instruction/sysBlocks/en/sys-blocks-overview-1.png)
+![Component panel (top): Charts, Window, Layout, AI, Data, Filter, Form, Document](pathname:///fat-notes-home/img/instruction/sysBlocks/en/sys-blocks-overview-1.png)
 
-*Top of the component panel: Charts, Window, Layout, AI, Data, Filter, Form, Office*
+*Top of the component panel: Charts, Window, Layout, AI, Data, Filter, Form, Document*
 
 ![Component panel (bottom): Dialog, Other](pathname:///fat-notes-home/img/instruction/sysBlocks/en/sys-blocks-overview-2.png)
 
@@ -91,10 +91,13 @@ Input, selection, and interaction controls for collecting parameters or triggeri
 - **Rate** — Star-based scoring.
 - **Color Picker** — Pick a color value for use in other settings.
 
-### [Office](./office.md)
+### [Document](./office.md)
 
-View and work with common office documents directly on a page.
+Write notes on a page and view common office documents inline.
 
+- **Text** — A plain text block.
+- **Markdown** — Write structured content with Markdown syntax.
+- **Rich Text** — A WYSIWYG editor supporting bold, italic, colors, and more.
 - **Excel** — Embed a spreadsheet to view and edit tabular data.
 - **Word** — Embed and preview Word documents.
 - **PPT** — Embed and play presentations.
@@ -111,11 +114,8 @@ Modal interactions and lightweight feedback.
 
 ### [Other](./misc.md)
 
-Content display and automation components that do not fit the categories above.
+Media display and automation components that do not fit the categories above.
 
-- **Text** — A plain text block.
-- **Markdown** — Write structured content with Markdown syntax.
-- **Rich Text** — A WYSIWYG editor supporting bold, italic, colors, and more.
 - **Image** — Display an image.
 - **Video** — Play a video file or video link.
 - **IFrame** — Embed an external web page.

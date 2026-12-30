@@ -126,7 +126,7 @@ Extensions are not "done once installed" — they must eventually be consumed by
 
 - **Functions / Workflows**: after install or creation, open and use directly from the "Functions" / "Run" entries — visible, clickable small apps / automations.
 - **Skills**: once connected to the AI chat, give the AI a specialized ability, appearing among the AI's available skills.
-- **MCP Tools / MCP Servers**: expose external tools / services to the AI as callable functions or resources.
+- **MCP Tools / MCP Servers**: expose external tools / services to the AI as callable functions or resources. After launch the host also writes `%LOCALAPPDATA%\FatNotes\mcp.json`, so an external agent can call currently enabled host tools through `FatNotesMcp.exe`.
 - **Plugins / Advanced Plugins**: enhance FatNotes' UI or data-processing; usually auto-loaded on startup.
 - **Collections**: bring in a related group of extensions at once, all taking effect together.
 

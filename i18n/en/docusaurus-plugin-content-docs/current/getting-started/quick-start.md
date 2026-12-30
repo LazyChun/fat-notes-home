@@ -12,7 +12,9 @@ This guide walks you through the basic setup and your first knowledge workspace.
 
 Head to the <a href="/fat-notes-home/en/download">download page</a> for the current version, installer, and checksum. The download page always lists the latest build; if you already have an older version, use "Check for Updates" inside the app.
 
-System requirements: Windows 10 or later with the WebView2 runtime (already included on most systems). Download the installer and follow the prompts—no extra environment setup needed.
+System requirements: Windows 10 or later with the WebView2 runtime (already included on most systems). Download the installer and follow the prompts—no extra environment setup needed. The first audio or video playback / transcode prepares ffmpeg in the background and shows download progress.
+
+After install, open Help → About to see the current version, the AGPL notice, and links to the source repository and license.
 
 ## 2. Create a workspace
 

@@ -26,5 +26,5 @@ New to FatNotes? Follow the [Quick Start](./getting-started/quick-start.md) to s
 Want to improve this website? Read [Editing the documentation](./getting-started/write-docs.md). English content lives under `i18n/en/docusaurus-plugin-content-docs/current/`. Once changes reach GitHub, the site is rebuilt and published automatically.
 
 :::tip Local-first
-FatNotes keeps your data on your own machine. Configure backup and sync according to your own data security requirements.
+FatNotes keeps your data on your own machine. The software is released under AGPLv3; configure backup and sync according to your own data security requirements.
 :::

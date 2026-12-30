@@ -10,7 +10,7 @@ description: "FatNotes Flow Widgets: workflow cards, workflow component nodes, m
 > [Flow Automation](../flow-automation.md) explains **how to wire nodes together**. This chapter explains **how to reuse a finished flow as a component** — across pages and inside other flows.
 
 :::note A clarification
-"Flow Widgets" is a **documentation chapter**, not a category in the component panel. The panel groups blocks as *Chart / Window / Layout / AI / Data / Filter / Form / Office / Dialog / Other*, see [Overview](./overview.md). In the app, two layers correspond to this chapter.
+"Flow Widgets" is a **documentation chapter**, not a category in the component panel. The panel groups blocks as *Chart / Window / Layout / AI / Data / Filter / Form / Document / Dialog / Other*, see [Overview](./overview.md). In the app, two layers correspond to this chapter.
 :::
 
 ## Two layers of reuse
@@ -144,7 +144,7 @@ Need visible results, scheduling, or chart linkage on a page → workflow **card
 ## Typical setups
 
 1. **Scheduled pipeline** — a Data Processing card runs "fetch → clean → write table" daily at 08:00; [charts](./chart.md) query the processed table.
-2. **AI Q&A dashboard** — an [input](./form.md) variable feeds a Think card; the result is written back to a variable and shown by a [text](./misc.md) block with title highlighting.
+2. **AI Q&A dashboard** — an [input](./form.md) variable feeds a Think card; the result is written back to a variable and shown by a [text](./office.md) block with title highlighting.
 3. **Flow reuse** — save a "login + export" screen flow, then call it from several automations via the Screen Sprite Workflow node.
 4. **Failure notice** — the error branch fires a [notification](./dialog.md) when the flow ends.
 

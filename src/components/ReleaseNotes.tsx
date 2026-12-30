@@ -19,6 +19,8 @@ import type {ChangeKind} from '../data/releases';
 interface ReleaseNotesProps {
   /** 只展示最近 N 个版本，不传则展示全部 */
   limit?: number;
+  /** 只展示正式发布版本，隐藏开发快照 */
+  stableOnly?: boolean;
 }
 
 type Filter = 'all' | ChangeKind;
@@ -56,9 +58,12 @@ const copy = {
 };
 
 /** 渲染版本切换 + 变更明细的交互控制台 */
-export default function ReleaseNotes({limit}: ReleaseNotesProps): ReactNode {
+export default function ReleaseNotes({limit, stableOnly}: ReleaseNotesProps): ReactNode {
   const locale = useLocale();
-  const list = typeof limit === 'number' ? releases.slice(0, limit) : releases;
+  const source = stableOnly
+    ? releases.filter((entry) => entry.channel === 'stable')
+    : releases;
+  const list = typeof limit === 'number' ? source.slice(0, limit) : source;
   const [activeId, setActiveId] = useState(list[0].id);
   const [filter, setFilter] = useState<Filter>('all');
 

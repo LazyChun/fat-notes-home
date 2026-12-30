@@ -133,7 +133,7 @@ From the page description:
 | --- | --- | --- |
 | Basic | Name (required) | Layout name, placeholder "Enter a layout name" |
 | Basic | Description | Optional note on who the layout is for |
-| Tab | Categories | Drag to reorder, hide per category (Charts, Window, Layout, AI, Data, Filter, Form, Office, Dialog, Plugin, Other, …) |
+| Tab | Categories | Drag to reorder, hide per category (Charts, Window, Layout, AI, Data, Filter, Form, Document, Dialog, Plugin, Other, …) |
 | Tab | Components | Reorder components and hide individual ones |
 | Tab | Functions | Reorder and hide function entries |
 | List | Drag handle + Hide checkbox | List order becomes panel order; the note says hiding a category also hides its components |
@@ -148,7 +148,7 @@ From the page description:
 
 :::tip Typical layouts
 - **Beginner**: keep Text, Markdown, Table, Line, Pie; hide AI, Terminal, Code and other advanced items.
-- **Data team**: move Charts, Filter and Data Source to the top; hide Office and media components.
+- **Data team**: move Charts, Filter and Data Source to the top; hide Document and media components.
 - **Demo**: order components by the presentation flow so they are quick to find on screen.
 :::
 

@@ -25,7 +25,7 @@ description: "FatCut（fat-cut）插件详解：剪映式多轨视频剪辑工�
 | 片段属性 | 源入点 / 时长 / 音量 / 不透明度 / 速度 / 变换（缩放 · 旋转） |
 | AI 剪辑 | 提示词 → 生成 LiteGraph 剪辑编排图 → 一键生成时间线；节点编辑器可微调每段素材 / 转场 / 滤镜 |
 | AI 配置 | 素材识别模型 + 视频剪辑模型（来自 FatNotes 宿主配置） |
-| 导出 | 输出路径 / 格式（MP4·H.264 / MOV / WebM）/ 分辨率 / 帧率，本地 ffmpeg 合成 |
+| 导出 | 输出路径 / 格式（MP4·H.264 / MOV / WebM）/ 分辨率 / 帧率，本地 ffmpeg 合成。宿主会在后台准备 ffmpeg，首次导出时若仍在下载会等待完成 |
 
 ![剪辑工作台总览（带区域标注）](pathname:///fat-notes-home/img/instruction/fatCut/zh/fc-workbench.png)
 
@@ -215,7 +215,7 @@ description: "FatCut（fat-cut）插件详解：剪映式多轨视频剪辑工�
 | 帧率 | 跟随工程帧率（如 30fps） |
 | 时长 | 时间线总时长（只读，如 26.9 秒） |
 
-点「开始导出」由本地 ffmpeg 合成，进度可在对话框内查看。
+点「开始导出」由本地 ffmpeg 合成，进度可在对话框内查看。若 ffmpeg 仍在后台准备，导出会等待同一次安装完成。
 
 ![导出对话框](pathname:///fat-notes-home/img/instruction/fatCut/zh/fc-export.png)
 

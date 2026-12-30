@@ -471,7 +471,7 @@ export default function Download(): ReactNode {
                 {pick(copy.logAll, locale)} <span aria-hidden="true">↗</span>
               </Link>
             </div>
-            <ReleaseNotes limit={3} />
+            <ReleaseNotes stableOnly />
           </div>
         </section>
 

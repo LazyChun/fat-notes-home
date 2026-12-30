@@ -6,36 +6,46 @@
  * - 远端 version.json：https://raw.giteeusercontent.com/lazychun/fat-notes/raw/master/version.json
  * - 本地开发提交记录（git log，未公开发布）
  *
- * 说明：主程序源码未公开发布，对外只提供 Windows 安装包；页面只引用发行版页面地址，
- * 不提供源码包或仓库链接。DOWNLOAD 始终表示当前可下载版本，历史版本信息放在
- * PREVIOUS_DOWNLOAD / DOWNLOAD_011 / FIRST_DOWNLOAD；dev 条目是正式版发布前的阶段性记录，不代表另行发布的安装包。
+ * 说明：下载页对外只提供 Windows 安装包；页面只引用发行版页面地址。
+ * 应用内「关于」可打开源代码仓库与 AGPL 许可证。DOWNLOAD 始终表示当前可下载版本，
+ * 历史版本信息放在 PREVIOUS_DOWNLOAD / DOWNLOAD_012 / DOWNLOAD_011 / FIRST_DOWNLOAD；
+ * dev 条目是正式版发布前的阶段性记录，不代表另行发布的安装包。
  * 发布新版时：更新 DOWNLOAD，把旧值移入 PREVIOUS_DOWNLOAD，把更早的版本依次后移
  * （必要时新增历史常量），并在 releases 数组头部追加一项。
  *
  * @author By AICode
- * @date 2026-11-21
+ * @date 2026-12-30
  */
 
 import {L} from './i18n';
 import type {Localized} from './i18n';
 
-/** 当前可下载版本的真实信息（v0.1.3，2026-11-21 23:13 发布） */
+/** 当前可下载版本的真实信息（v0.1.4，2026-12-30 14:31 发布） */
 export const DOWNLOAD = {
-  version: '0.1.3',
-  fileName: 'FatNotes-Setup-0.1.3.exe',
+  version: '0.1.4',
+  fileName: 'FatNotes-Setup-0.1.4.exe',
   /** Gitee 附件直链，应用内「检查更新」也使用同一地址规则 */
-  url: 'https://gitee.com/lazychun/fat-notes/releases/download/v0.1.3/FatNotes-Setup-0.1.3.exe',
+  url: 'https://gitee.com/lazychun/fat-notes/releases/download/v0.1.4/FatNotes-Setup-0.1.4.exe',
   /** 远端 version.json 提供的安装包 MD5，与本地 dist 打包产物一致 */
-  md5: 'b2db738cde15d9753c9db7d6f128cb22',
-  /** Content-Length: 64153012 bytes */
-  fileSize: '61.2 MB',
-  publishedAt: '2026-11-21',
+  md5: '4cf4daf87ce2073dc13acbf470934cc8',
+  /** Content-Length: 65444095 bytes */
+  fileSize: '62.4 MB',
+  publishedAt: '2026-12-30',
   releasesUrl: 'https://gitee.com/lazychun/fat-notes/releases',
-  releaseTagUrl: 'https://gitee.com/lazychun/fat-notes/releases/tag/v0.1.3',
+  releaseTagUrl: 'https://gitee.com/lazychun/fat-notes/releases/tag/v0.1.4',
 } as const;
 
 /** 上一个正式版本，仅供更新日志里的历史版本展示 */
 export const PREVIOUS_DOWNLOAD = {
+  version: '0.1.3',
+  fileName: 'FatNotes-Setup-0.1.3.exe',
+  url: 'https://gitee.com/lazychun/fat-notes/releases/download/v0.1.3/FatNotes-Setup-0.1.3.exe',
+  fileSize: '61.2 MB',
+  releaseTagUrl: 'https://gitee.com/lazychun/fat-notes/releases/tag/v0.1.3',
+} as const;
+
+/** v0.1.2 历史安装包，仅供更新日志里的历史版本展示 */
+export const DOWNLOAD_012 = {
   version: '0.1.2',
   fileName: 'FatNotes-Setup-0.1.2.exe',
   url: 'https://gitee.com/lazychun/fat-notes/releases/download/v0.1.2/FatNotes-Setup-0.1.2.exe',
@@ -89,6 +99,83 @@ export interface ReleaseEntry {
 
 /** 按时间倒序：第 1 项为当前下载版本，其余为历史版本与开发记录 */
 export const releases: ReleaseEntry[] = [
+  {
+    id: 'v0.1.4',
+    version: 'v0.1.4',
+    date: '2026-12-30',
+    channel: 'stable',
+    title: L('媒体组件后台准备与开放能力', 'Background Media Setup & Open Capabilities'),
+    summary: L(
+      '第五个公开预览版。官方发布说明为「更新ffmpeg加载方式」；12 月以来的 MCP 对外接口、思考模型调用、文档分类与关于窗口许可证信息也一并打包。',
+      'Fifth public preview. Official notes say "updated ffmpeg loading"; bundled with the December MCP stdio server, thinking-model calls, Document category, and About-dialog license links.',
+    ),
+    changes: [
+      {
+        kind: 'improve',
+        text: L(
+          '更新 ffmpeg 加载方式（官方发布说明）。',
+          'Updated how ffmpeg is loaded (official release note).',
+        ),
+      },
+      {
+        kind: 'feat',
+        text: L(
+          '启动后在后台准备 ffmpeg，下载与解压进度会提示；播放和转码仍等待同一次安装完成（12-30）。',
+          'ffmpeg is prepared in the background after launch, with download and extract progress; playback and transcoding still wait on the same install (Dec 30).',
+        ),
+      },
+      {
+        kind: 'feat',
+        text: L(
+          '安装包附带 AGPL 许可证；「关于」窗口展示许可证说明，并可打开源代码与许可证（12-30）。',
+          'The installer ships the AGPL license; About shows the license notice and can open the source repository and license text (Dec 30).',
+        ),
+      },
+      {
+        kind: 'feat',
+        text: L(
+          '提供通用 MCP stdio 服务，外部 Agent 可发现并调用当前已启用的宿主工具（12-02）。',
+          'A generic MCP stdio server lets external agents discover and call the host tools that are currently enabled (Dec 2).',
+        ),
+      },
+      {
+        kind: 'fix',
+        text: L(
+          '思考模型改为流式拉取，并拆分连接 / 读取超时，长推理过程不易被中途切断（12-17）。',
+          'Thinking models now stream responses, with separate connect and read timeouts so long reasoning is less likely to be cut off (Dec 17).',
+        ),
+      },
+      {
+        kind: 'improve',
+        text: L(
+          '组件面板把「办公」改名为「文档」，文本、Markdown、富文本归入该分类（12-29）。',
+          'The component panel renamed Office to Document and moved Text, Markdown, and Rich Text into that category (Dec 29).',
+        ),
+      },
+      {
+        kind: 'improve',
+        text: L(
+          '当前页签用名称颜色标出，不再单独显示编辑中状态（12-28）。',
+          'The active page tab is marked by name color instead of a separate in-edit state (Dec 28).',
+        ),
+      },
+      {
+        kind: 'improve',
+        text: L(
+          '版本号升至 0.1.4，安装包与自动更新通道同步更新（12-30）。',
+          'Version bumped to 0.1.4 with the installer and in-app update channel kept in sync (Dec 30).',
+        ),
+      },
+    ],
+    assets: [
+      {
+        label: L('Windows 安装包', 'Windows installer'),
+        meta: `${DOWNLOAD.fileName} · ${DOWNLOAD.fileSize}`,
+        url: DOWNLOAD.url,
+      },
+    ],
+    releaseUrl: DOWNLOAD.releaseTagUrl,
+  },
   {
     id: 'v0.1.3',
     version: 'v0.1.3',
@@ -160,11 +247,11 @@ export const releases: ReleaseEntry[] = [
     assets: [
       {
         label: L('Windows 安装包', 'Windows installer'),
-        meta: `${DOWNLOAD.fileName} · ${DOWNLOAD.fileSize}`,
-        url: DOWNLOAD.url,
+        meta: `${PREVIOUS_DOWNLOAD.fileName} · ${PREVIOUS_DOWNLOAD.fileSize}`,
+        url: PREVIOUS_DOWNLOAD.url,
       },
     ],
-    releaseUrl: DOWNLOAD.releaseTagUrl,
+    releaseUrl: PREVIOUS_DOWNLOAD.releaseTagUrl,
   },
   {
     id: 'v0.1.2',
@@ -230,11 +317,11 @@ export const releases: ReleaseEntry[] = [
     assets: [
       {
         label: L('Windows 安装包', 'Windows installer'),
-        meta: `${PREVIOUS_DOWNLOAD.fileName} · ${PREVIOUS_DOWNLOAD.fileSize}`,
-        url: PREVIOUS_DOWNLOAD.url,
+        meta: `${DOWNLOAD_012.fileName} · ${DOWNLOAD_012.fileSize}`,
+        url: DOWNLOAD_012.url,
       },
     ],
-    releaseUrl: PREVIOUS_DOWNLOAD.releaseTagUrl,
+    releaseUrl: DOWNLOAD_012.releaseTagUrl,
   },
   {
     id: 'v0.1.1',

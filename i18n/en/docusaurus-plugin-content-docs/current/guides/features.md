@@ -140,7 +140,7 @@ The AI settings hub manages every AI capability:
 | **Memory** | Remember preferences and facts across sessions |
 | **Agents & skills** | Task decomposition, tool calling, custom agent strategies |
 | **OCR / TTS / ASR** | Image to text, text to speech, speech to text |
-| **MCP** | Standard Model Context Protocol servers extend the AI's tool boundary |
+| **MCP** | Connect external MCP servers to extend the AI's tools; a stdio server can also expose currently enabled host tools to external agents |
 
 Press `Ctrl + K` to open the command palette and jump straight into chat:
 
@@ -172,6 +172,8 @@ Below is the assistant embedded in a live dashboard — the right-side Chat pane
 ![Terminal block: PowerShell / CMD / Bash](pathname:///fat-notes-home/img/features/terminal.png)
 
 - **Bilingual UI** (zh_CN / en_US), **in-app auto update**, and an **asset repository** that centralizes images and media
+- **On-demand media components**: the first playback or transcode downloads ffmpeg in the background, with progress shown and without blocking startup
+- **About and license**: Help → About shows the version and AGPL notice, and can open the source repository and license text
 
 ---
 

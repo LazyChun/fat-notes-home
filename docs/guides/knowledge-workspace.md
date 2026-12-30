@@ -30,7 +30,7 @@ FatNotes 采用接近专业 IDE 的界面布局来承载复杂的知识工作。
 
 工作台可以承载多种内容形态，同一页面内可以混排：
 
-- **文档类**：Markdown、富文本、代码（Monaco 编辑器）、类 Excel 电子表格（Univer）、Word、PPT、PDF。
+- **文档类**：文本、Markdown、富文本、代码（Monaco 编辑器）、类 Excel 电子表格（Univer）、Word、PPT、PDF。
 - **图表类**：折线、饼图、热力、K 线等 ECharts 图表块。
 - **工具类**：终端、流程图、思维导图、数据看板组件。
 

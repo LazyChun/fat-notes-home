@@ -30,7 +30,7 @@ FatNotes uses an IDE-inspired layout for serious knowledge work. The folder tree
 
 The workspace hosts many content types on the same page:
 
-- **Documents**: Markdown, rich text, code (Monaco), spreadsheet-like sheets (Univer), Word, PPT, PDF.
+- **Documents**: Text, Markdown, rich text, code (Monaco), spreadsheet-like sheets (Univer), Word, PPT, PDF.
 - **Charts**: ECharts-based blocks such as line, pie, heatmap, and candlestick charts.
 - **Tools**: terminals, flow diagrams, mind maps, and dashboard widgets.
 

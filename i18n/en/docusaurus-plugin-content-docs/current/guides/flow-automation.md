@@ -16,7 +16,7 @@ The flow editor breaks a task into connected **nodes**. Drag nodes onto a canvas
 | Data | Data source query / write, expression, code execution |
 | AI | LLM call, knowledge retrieval, Agent |
 | External interaction | HTTP request, screen automation (mouse / keyboard / image / color matching), browser automation (Playwright) |
-| Media | Audio/video conversion, TTS, ASR, OCR |
+| Media | Audio/video conversion, TTS, ASR, OCR. The first transcode prepares ffmpeg in the background and shows download progress |
 
 ## Common scenarios
 

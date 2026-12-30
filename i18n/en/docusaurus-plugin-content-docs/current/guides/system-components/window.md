@@ -108,7 +108,7 @@ Window blocks have very few private options; appearance lives in [Common Configu
 
 ## Typical setups
 
-1. **Workbench home** — Function Panel with buttons + Terminal pinned to a project folder + a Markdown note from [Others](./misc.md).
+1. **Workbench home** — Function Panel with buttons + Terminal pinned to a project folder + a Markdown note from [Document](./office.md).
 2. **Ops dashboard** — metrics on top, a persistent Terminal below: investigate without switching windows.
 3. **Technical doc page** — Code block for the script, Markdown card for parameters, [IFrame](./misc.md) for the reference docs.
 

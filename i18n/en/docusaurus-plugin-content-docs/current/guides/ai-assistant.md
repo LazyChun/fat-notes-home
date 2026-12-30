@@ -59,6 +59,8 @@ The AI supports multi-turn dialogue: after creation you can add "move it to the 
 
 Through AI Settings you can connect **Skills** and **MCP Tools / Servers**, giving the conversation specialized abilities (writing reports, looking up material, calling external tools). See [Extension Center](./extensions.md).
 
+After launch, FatNotes also writes an MCP client config to `%LOCALAPPDATA%\FatNotes\mcp.json`. An external agent can start `FatNotesMcp.exe` from the install folder over stdio, `discover` the host tools that are currently enabled, then `query` them. FatNotes must stay running; delete, clear, and reset tools require `confirm=true`.
+
 ## Usage tips
 
 - **Be specific for better results**: state the card type, data dimensions, position and size so the AI gets close on the first try.

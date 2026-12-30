@@ -59,6 +59,8 @@ AI 支持多轮对话：创建后追加「把位置挪到右边」「换成柱�
 
 通过 AI 设置接入 **Skills** 与 **MCP Tools / Servers**，可以让对话具备专门能力（写报告、查资料、调用外部工具）。相关内容见[扩展中心](./extensions.md)。
 
+FatNotes 启动后还会写出 MCP 客户端配置（`%LOCALAPPDATA%\FatNotes\mcp.json`）。外部 Agent 用安装目录里的 `FatNotesMcp.exe` 以 stdio 接入后，可以 `discover` 当前已启用的宿主工具，再用 `query` 调用。需要 FatNotes 保持运行；删除、清空、重置类操作必须带 `confirm=true`。
+
 ## 四、使用技巧
 
 - **描述越具体，结果越准**：说明卡片类型、数据维度、位置与尺寸，AI 一次就能贴近你的预期。
