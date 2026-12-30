@@ -25,6 +25,8 @@ FatNotes（肥宅笔记）是一个**本地优先的桌面级知识工作台**�
 
 准备为官网补充内容？请阅读[如何编辑本站文档](./getting-started/write-docs.md)。保存在 `docs/` 下的 Markdown 文件会成为中文文档；提交并推送到 GitHub 后，官网将自动构建并更新。
 
+FatNotes 已开源，源码见 [LazyChun/fat-notes](https://github.com/LazyChun/fat-notes)。
+
 :::tip 本地优先
 FatNotes 以本地工作体验为核心，你的数据保存在自己的电脑上。软件依据 AGPLv3 发布；重要数据如何备份与同步，仍应根据你的数据安全要求进行配置。
 :::

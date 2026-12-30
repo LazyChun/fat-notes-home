@@ -14,7 +14,7 @@ Head to the <a href="/fat-notes-home/en/download">download page</a> for the curr
 
 System requirements: Windows 10 or later with the WebView2 runtime (already included on most systems). Download the installer and follow the prompts—no extra environment setup needed. The first audio or video playback / transcode prepares ffmpeg in the background and shows download progress.
 
-After install, open Help → About to see the current version, the AGPL notice, and links to the source repository and license.
+After install, open Help → About to see the current version, the AGPL notice, and links to the source repository and license. Source repository: [LazyChun/fat-notes](https://github.com/LazyChun/fat-notes).
 
 ## 2. Create a workspace
 

@@ -173,7 +173,7 @@ Below is the assistant embedded in a live dashboard — the right-side Chat pane
 
 - **Bilingual UI** (zh_CN / en_US), **in-app auto update**, and an **asset repository** that centralizes images and media
 - **On-demand media components**: the first playback or transcode downloads ffmpeg in the background, with progress shown and without blocking startup
-- **About and license**: Help → About shows the version and AGPL notice, and can open the source repository and license text
+- **About and license**: Help → About shows the version and AGPL notice, and can open the source repository and license text. Source: [LazyChun/fat-notes](https://github.com/LazyChun/fat-notes)
 
 ---
 
@@ -362,6 +362,7 @@ Install the zip in-app under "Settings → Advanced plugins". For development, r
 
 - Download and install: see the [Quick Start](../getting-started/quick-start.md)
 - Requirements: Windows 10+ (WebView2 runtime), install and go
+- Source repository: [LazyChun/fat-notes](https://github.com/LazyChun/fat-notes)
 
 :::tip Always evolving
 FatNotes iterates fast. Screenshots in this document come from the latest release; the UI may change slightly between versions.

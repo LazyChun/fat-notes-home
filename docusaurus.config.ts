@@ -122,6 +122,10 @@ const config: Config = {
           title: '社区',
           items: [
             {
+              label: 'FatNotes 源码',
+              href: 'https://github.com/LazyChun/fat-notes',
+            },
+            {
               label: 'GitHub',
               href: 'https://github.com/LazyChun/fat-notes-home',
             },

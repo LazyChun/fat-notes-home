@@ -207,7 +207,7 @@ AI 助手常驻工作台右侧栏，随时唤起对话，且**天然理解你的
 
 - **中英双语**（zh_CN / en_US）、**应用内自动更新**、**资源仓库**（图片 / 音视频素材统一管理）
 - **媒体组件按需准备**：首次播放或转码时，ffmpeg 在后台下载，界面提示进度，不阻塞启动
-- **关于与许可证**：帮助菜单打开「关于」，可查看版本、AGPL 说明，并打开源代码与许可证
+- **关于与许可证**：帮助菜单打开「关于」，可查看版本、AGPL 说明，并打开源代码与许可证。源码仓库：[LazyChun/fat-notes](https://github.com/LazyChun/fat-notes)
 
 ---
 
@@ -396,6 +396,7 @@ fn-ext pack    # 产出 release/<code>_v<version>.zip
 
 - 下载与安装：见 [快速开始](../getting-started/quick-start.md)
 - 系统要求：Windows 10+（WebView2 运行时），安装即用
+- 开源仓库：[LazyChun/fat-notes](https://github.com/LazyChun/fat-notes)
 
 :::tip 持续进化
 FatNotes 仍在快速迭代，本文截图来自当前最新版本，界面可能随版本略有变化。
